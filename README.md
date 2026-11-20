@@ -5,15 +5,15 @@ This project belongs to the **Modeling and Simulation** course and aims to numer
 
 The system solves the **2D Wave Equation** over a grid, making it possible to naturally observe fundamental wave phenomena such as reflection off walls, bending around edges (diffraction), and **constructive and destructive interference**, while recording the resulting signal at a virtual measurement point (sensor).
 
----
-
 ## Theoretical Background and Mathematical Model
 
 ### 1. The 2D Wave Equation
 The propagation of a wave `u(x, y, t)` in a uniform medium is described by the partial differential wave equation:
 
 ```text
+
 d²u / dt² = c² * (d²u / dx² + d²u / dy²)
+
 ```
 
 Where:
@@ -42,6 +42,3 @@ Where `C` is a tuning constant (called the *Courant number*) that relates the wa
 When the wavefront hits the flat surface and the triangular obstacle, part of the wave bounces back (reflection) and part bends around the corners (diffraction). At an observation point `(i_s, j_s)` placed inside the grid, the measured signal is the sum of all waves reaching that spot:
 * **Constructive interference:** Two or more wave crests arrive in phase, adding their amplitudes together and producing a stronger signal.
 * **Destructive interference:** The crest of one wave meets the trough of another, canceling each other out and reducing the amplitude.
-
----
-
