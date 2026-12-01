@@ -216,9 +216,11 @@ Durante el desarrollo se realizaron las siguientes verificaciones:
 
 ## Conclusiones
 
+La simulación acústica 2D mediante el método FDTD permitió observar de forma clara cómo una onda plana armónica se propaga sobre una malla discretizada y cómo su comportamiento cambia al interactuar con geometrías rígidas como una superficie plana y un obstáculo triangular.
 
+El uso de un número de Courant de 0.5 mantuvo la estabilidad numérica durante toda la ejecución de 600 pasos, evitando explosiones o comportamientos artificiales en la malla. Asimismo, la combinación de fronteras absorbentes en los bordes exteriores y celdas rígidas en los obstáculos permitió apreciar reflexiones, difracción y zonas de interferencia sin que el dominio quedara saturado de rebotes espurios.
 
-[Escribe aquí tus conclusiones personales sobre el comportamiento de la simulación, la utilidad del método FDTD y lo aprendido en el proyecto.]
+Registrar la amplitud en el sensor virtual ubicado en (220, 100) dentro de output/sensor_data.csv, junto con la generación automática de cuadros y de la animación en output/wave_simulation.gif, facilitó contrastar lo que ocurre visualmente en el espacio con la evolución temporal de la señal. Este flujo automatizado hace que el modelo sea práctico para experimentar con distintas posiciones de obstáculos, frecuencias o sensores en un entorno de modelado y simulación.
 
 
 
