@@ -32,7 +32,7 @@ Este proyecto se distribuye bajo la licencia **GPL-3.0**. Consulta el archivo `L
 
 
 
-El estudio de la propagación de ondas en medios con obstáculos es fundamental en acústica, física aplicada e ingeniería. Resolver analíticamente la ecuación de onda en dominios con geometrías irregulares o múltiples reflexiones suele ser complejo, por lo que los métodos numericos en malla resultan una herramienta clave en modelado y simulación.
+El estudio de la propagación de ondas en medios con obstáculos es fundamental en acústica, física aplicada e ingeniería. Resolver analíticamente la ecuación de onda en dominios con geometrías irregulares o múltiples reflexiones suele ser complejo, por lo que los métodos numéricos en malla resultan una herramienta clave en modelado y simulación.
 
 
 
@@ -52,7 +52,7 @@ Este proyecto implementa una simulación acústica 2D basada en **FDTD** (*Finit
 
 
 
-   $$\frac{\partial^2 u}{\partial t^2} = c^2 \left( \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} \right)$$
+   `d²u / dt² = c² * (d²u / dx² + d²u / dy²)`
 
 
 
@@ -62,7 +62,7 @@ Este proyecto implementa una simulación acústica 2D basada en **FDTD** (*Finit
 
 
 
-   $$C \le \frac{1}{\sqrt{2}} \approx 0.7071$$
+   `C <= 1 / sqrt(2) ≈ 0.7071`
 
 
 
@@ -138,19 +138,35 @@ sound-wave-modeling/
 
 * Compilador `gcc` con soporte para librería matemática (`-lm`).
 
-* `python3` con la librería **Pillow** (`PIL`) instalada (por ejemplo, mediante `sudo apt install python3-pil` o un entorno virtual `.venv`).
+* `python3` con la librería **Pillow** (`PIL`) instalada (por ejemplo, mediante `sudo apt install python3-pil` o `pip install pillow`).
 
 * Entorno Linux / macOS / WSL (la apertura automática del GIF mediante `cmd.exe` está pensada para WSL en Windows).
 
 
 
-### Compilación y ejecución desde la raíz del repositorio
+### Clonación, compilación y ejecución
+
+
+
+Clona el repositorio y entra en la carpeta raíz del proyecto:
 
 
 
 ```bash
 
-cd /mnt/c/Users/pacos/git/sound-wave-modeling
+git clone https://github.com/Negativeboy666/sound-wave-modeling.git
+
+cd sound-wave-modeling
+
+```
+
+
+
+Crea el directorio de salida, compila el código y ejecuta la simulación:
+
+
+
+```bash
 
 mkdir -p output
 
@@ -216,11 +232,17 @@ Durante el desarrollo se realizaron las siguientes verificaciones:
 
 ## Conclusiones
 
+
+
 La simulación acústica 2D mediante el método FDTD permitió observar de forma clara cómo una onda plana armónica se propaga sobre una malla discretizada y cómo su comportamiento cambia al interactuar con geometrías rígidas como una superficie plana y un obstáculo triangular.
 
-El uso de un número de Courant de 0.5 mantuvo la estabilidad numérica durante toda la ejecución de 600 pasos, evitando explosiones o comportamientos artificiales en la malla. Asimismo, la combinación de fronteras absorbentes en los bordes exteriores y celdas rígidas en los obstáculos permitió apreciar reflexiones, difracción y zonas de interferencia sin que el dominio quedara saturado de rebotes espurios.
 
-Registrar la amplitud en el sensor virtual ubicado en (220, 100) dentro de output/sensor_data.csv, junto con la generación automática de cuadros y de la animación en output/wave_simulation.gif, facilitó contrastar lo que ocurre visualmente en el espacio con la evolución temporal de la señal. Este flujo automatizado hace que el modelo sea práctico para experimentar con distintas posiciones de obstáculos, frecuencias o sensores en un entorno de modelado y simulación.
+
+El uso de un número de Courant de `0.5` mantuvo la estabilidad numérica durante toda la ejecución de `600` pasos, evitando explosiones o comportamientos artificiales en la malla. Asimismo, la combinación de fronteras absorbentes en los bordes exteriores y celdas rígidas en los obstáculos permitió apreciar reflexiones, difracción y zonas de interferencia sin que el dominio quedara saturado de rebotes espurios.
+
+
+
+Registrar la amplitud en el sensor virtual ubicado en `(220, 100)` dentro de `output/sensor_data.csv`, junto con la generación automática de cuadros y de la animación en `output/wave_simulation.gif`, facilitó contrastar lo que ocurre visualmente en el espacio con la evolución temporal de la señal. Este flujo automatizado hace que el modelo sea práctico para experimentar con distintas posiciones de obstáculos, frecuencias o sensores en un entorno de modelado y simulación.
 
 
 
