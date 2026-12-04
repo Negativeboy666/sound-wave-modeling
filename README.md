@@ -11,6 +11,7 @@ Simulador numérico en lenguaje **C** para modelar la propagación, reflexión, 
 
 
 * **Autor:** Francisco Santana González (`Negativeboy666`)
+* **Asistencia Tecnica:** Gemini(Google)
 
 * **Contacto:** `paco.puma@comunidad.unam.mx`
 
