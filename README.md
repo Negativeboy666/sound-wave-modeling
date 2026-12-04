@@ -224,6 +224,10 @@ Durante el desarrollo se realizaron las siguientes verificaciones:
 
 * **Registro cuantitativo:** El archivo `output/sensor_data.csv` captura la evolución temporal de la amplitud en `(220, 100)`, mostrando el tramo inicial en reposo previo al arribo de la onda y las variaciones posteriores producto de la superposición de frentes directos y reflejados/difractados.
 
+<img width="900" height="600" alt="wave_simulation" src="https://github.com/user-attachments/assets/90344863-9634-4ae9-8719-21f3a10243ac" />
+
+
+
 
 
 ---
